@@ -7,7 +7,7 @@
 | Live at | davehannum.com |
 | Deploys from | Vercel project dave-hannum-brand; main goes to production |
 | Owning tool | Not decided |
-| Next action | Review the shared-site deployment, then move the Hannum Strategy domains to this Vercel project. |
+| Next action | Review the redesigned MindDocket product page preview and approve promotion. Review the shared-site deployment before the Hannum Strategy domain cutover. |
 
 ## Hannum Strategy cutover
 
@@ -16,6 +16,8 @@
 - The existing MindDocket page links to the Hannum Strategy policy. Draft PR #2 is superseded for website routing and remains open for disposition.
 
 ## Open items
+
+- MindDocket marketing page redesign prepared using actual blue library screenshots, six sections, current App Store download, upcoming iPad layout labeled in review and upcoming seven-day trial and monthly/annual membership pricing without a free tier. Home page MindDocket availability and preview updated. Dave approved the website for production promotion.
 
 - PR [#1](https://github.com/davehannum/dave-hannum-brand/pull/1), opened October 28, 2026 (ET), is a superseded draft redesign.
 - PR [#2](https://github.com/davehannum/dave-hannum-brand/pull/2), opened November 9, 2026 (ET; November 10 UTC), contains an older draft policy. The existing Hannum Strategy policy is the URL linked from the current MindDocket page.
