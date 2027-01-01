@@ -4,13 +4,14 @@ import {readFileSync} from 'node:fs';
 const home=readFileSync(new URL('../index.html',import.meta.url),'utf8');
 const mind=readFileSync(new URL('../minddocket/index.html',import.meta.url),'utf8');
 const garmin=readFileSync(new URL('../garmin/index.html',import.meta.url),'utf8');
-test('MindDocket shows current free availability and labels planned Plus pricing accurately',()=>{
- assert.match(home,/Available on iPhone and iPad · Free to download/);
+test('MindDocket shows availability and trial-to-paid membership pricing accurately',()=>{
+ assert.match(home,/Available on iPhone and iPad/);
  assert.match(mind,/https:\/\/apps\.apple\.com\/us\/app\/id6832614651/);
  assert.match(mind,/\$49\.99/);
  assert.match(mind,/\$9\.99/);
  assert.match(mind,/7-day free trial/);
- assert.match(mind,/In development/);
+ assert.match(mind,/Membership · Upcoming/);
+ assert.doesNotMatch(mind,/>Free<|\$0(?:<|\s)|Download for free|Start free/);
  assert.match(mind,/iPad update · In review/);
  for(const kind of ['ideas','workouts','exercises','recipes','shopping','entertainment']) assert.match(mind,new RegExp('data-kind="'+kind+'"'));
 });
